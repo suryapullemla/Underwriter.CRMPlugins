@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Teja P\\source\\repos\\Underwriter.CRMPlugins\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79034AEC-7FCC-45AA-BD7F-F8FC21B9241F}|Underwriter.CRMPlugins.csproj|c:\\users\\teja p\\source\\repos\\underwriter.crmplugins\\businesslogic\\caseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79034AEC-7FCC-45AA-BD7F-F8FC21B9241F}|Underwriter.CRMPlugins.csproj|solutionrelative:businesslogic\\caseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79034AEC-7FCC-45AA-BD7F-F8FC21B9241F}|Underwriter.CRMPlugins.csproj|c:\\users\\teja p\\source\\repos\\underwriter.crmplugins\\case\\caseupdatepostoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79034AEC-7FCC-45AA-BD7F-F8FC21B9241F}|Underwriter.CRMPlugins.csproj|solutionrelative:case\\caseupdatepostoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79034AEC-7FCC-45AA-BD7F-F8FC21B9241F}|Underwriter.CRMPlugins.csproj|C:\\Users\\Teja P\\source\\repos\\Underwriter.CRMPlugins\\helper\\casehelpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79034AEC-7FCC-45AA-BD7F-F8FC21B9241F}|Underwriter.CRMPlugins.csproj|solutionrelative:helper\\casehelpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CaseHelpers.cs",
+              "DocumentMoniker": "C:\\Users\\Teja P\\source\\repos\\Underwriter.CRMPlugins\\Helper\\CaseHelpers.cs",
+              "RelativeDocumentMoniker": "Helper\\CaseHelpers.cs",
+              "ToolTip": "C:\\Users\\Teja P\\source\\repos\\Underwriter.CRMPlugins\\Helper\\CaseHelpers.cs",
+              "RelativeToolTip": "Helper\\CaseHelpers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T07:09:01.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CaseService.cs",
+              "DocumentMoniker": "C:\\Users\\Teja P\\source\\repos\\Underwriter.CRMPlugins\\BusinessLogic\\CaseService.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\CaseService.cs",
+              "ToolTip": "C:\\Users\\Teja P\\source\\repos\\Underwriter.CRMPlugins\\BusinessLogic\\CaseService.cs",
+              "RelativeToolTip": "BusinessLogic\\CaseService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAADwvyoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T07:09:02.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CaseUpdatePostOperation.cs",
+              "DocumentMoniker": "C:\\Users\\Teja P\\source\\repos\\Underwriter.CRMPlugins\\Case\\CaseUpdatePostOperation.cs",
+              "RelativeDocumentMoniker": "Case\\CaseUpdatePostOperation.cs",
+              "ToolTip": "C:\\Users\\Teja P\\source\\repos\\Underwriter.CRMPlugins\\Case\\CaseUpdatePostOperation.cs",
+              "RelativeToolTip": "Case\\CaseUpdatePostOperation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T07:09:02.365Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

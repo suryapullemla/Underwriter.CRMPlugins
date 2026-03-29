@@ -1,0 +1,68 @@
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\Underwriter.CRMPlugins.dll.config
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\Underwriter.CRMPlugins.dll
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\Underwriter.CRMPlugins.pdb
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\Microsoft.Crm.Sdk.Proxy.dll
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\Microsoft.Xrm.Sdk.dll
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Buffers.dll
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Memory.dll
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.ServiceModel.Http.dll
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.ServiceModel.Primitives.dll
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Text.Json.dll
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.ValueTuple.dll
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\Microsoft.Crm.Sdk.Proxy.xml
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\Microsoft.Xrm.Sdk.xml
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Buffers.xml
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Memory.xml
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.ServiceModel.Http.pdb
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.ServiceModel.Primitives.pdb
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Text.Json.xml
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\bin\Debug\System.ValueTuple.xml
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\obj\Debug\Underwriter.CRMPlugins.csproj.AssemblyReference.cache
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\obj\Debug\Underwriter.CRMPlugins.csproj.CoreCompileInputs.cache
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\obj\Debug\Underwri.BEB78743.Up2Date
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\obj\Debug\Underwriter.CRMPlugins.dll
+C:\Users\pusuryateja\source\repos\Underwriter.CRMPlugins\obj\Debug\Underwriter.CRMPlugins.pdb
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\Underwriter.CRMPlugins.dll.config
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\Underwriter.CRMPlugins.dll
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\Underwriter.CRMPlugins.pdb
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\Microsoft.Crm.Sdk.Proxy.dll
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\Microsoft.Xrm.Sdk.dll
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Buffers.dll
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Memory.dll
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.ServiceModel.Http.dll
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.ServiceModel.Primitives.dll
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Text.Json.dll
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.ValueTuple.dll
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\Microsoft.Crm.Sdk.Proxy.xml
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\Microsoft.Xrm.Sdk.xml
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Buffers.xml
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Memory.xml
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.ServiceModel.Http.pdb
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.ServiceModel.Primitives.pdb
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Text.Json.xml
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\bin\Debug\System.ValueTuple.xml
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\obj\Debug\Underwriter.CRMPlugins.csproj.AssemblyReference.cache
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\obj\Debug\Underwriter.CRMPlugins.csproj.CoreCompileInputs.cache
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\obj\Debug\Underwri.BEB78743.Up2Date
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\obj\Debug\Underwriter.CRMPlugins.dll
+C:\Users\Teja P\source\repos\Underwriter.CRMPlugins\obj\Debug\Underwriter.CRMPlugins.pdb
